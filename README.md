@@ -1,5 +1,15 @@
 # Keycloak-Admin-OpenAPI-Definition
 
+> **Deprecated / Archived:** This repository is no longer maintained and stops at Keycloak 23.0.7.
+>
+> Keycloak now publishes official OpenAPI definitions for the Admin REST API directly:
+>
+> - YAML: `https://www.keycloak.org/docs-api/latest/rest-api/openapi.yaml`
+> - JSON: `https://www.keycloak.org/docs-api/latest/rest-api/openapi.json`
+> - Versioned specs: replace `latest` with a release version (e.g. `https://www.keycloak.org/docs-api/26.8.3/rest-api/openapi.yaml`).
+>
+> The Admin REST API v1 OpenAPI definition is still labeled preview and has some known schema quirks for strict code generators. Keycloak is also building [Admin API v2](https://github.com/keycloak/keycloak/discussions/50186) (preview in Keycloak 26.8 via `--features=client-admin-api:v2`) with strict validation and an accurate OpenAPI specification.
+
 [OpenAPI definitions](https://github.com/OAI/OpenAPI-Specification) for
 [Keycloak](https://www.keycloak.org/)'s Admin API.
 
